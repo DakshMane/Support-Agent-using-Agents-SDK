@@ -38,7 +38,7 @@ Install the following before setup:
 ### 1. Clone the repository
 
 ```bash
-git clone <your-repository-url>
+git clone  https://github.com/DakshMane/Support-Agent-using-Agents-SDK.git
 cd supportly
 ```
 
